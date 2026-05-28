@@ -100,7 +100,7 @@ export function AttractionsBrowser() {
         </div>
       </div>
 
-      <section className="mx-auto max-w-7xl px-6 lg:px-10 py-16">
+      <section className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10 py-10 sm:py-16">
         {error && (
           <div className="mb-8 flex items-center gap-3 rounded-2xl border border-error/20 bg-error/5 px-5 py-4 text-error">
             <AlertCircle size={18} />
@@ -154,7 +154,7 @@ export function AttractionsBrowser() {
                         {Number(p.rating).toFixed(1)}
                       </div>
 
-                      <div className="absolute inset-x-0 bottom-0 p-5 lg:p-7 bg-gradient-to-t from-primary/95 via-primary/70 to-transparent opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500">
+                      <div className="absolute inset-x-0 bottom-0 p-5 lg:p-7 bg-gradient-to-t from-primary/95 via-primary/70 to-transparent opacity-100 translate-y-0 md:opacity-0 md:translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500">
                         <p className="text-xs font-semibold tracking-widest text-secondary-container uppercase mb-2">
                           {p.category_display}
                         </p>

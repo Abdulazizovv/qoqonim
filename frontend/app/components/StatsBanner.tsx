@@ -63,7 +63,7 @@ export function StatsBanner() {
   }, []);
 
   return (
-    <div className="glass-panel px-6 sm:px-10 py-8 grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-2">
+    <div className="glass-panel px-5 sm:px-10 py-5 sm:py-8 grid grid-cols-3 gap-2 sm:gap-2">
       {items.map((item, i) => (
         <motion.div
           key={item.label}
@@ -71,15 +71,15 @@ export function StatsBanner() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: i * 0.1 }}
-          className="text-center sm:border-r last:sm:border-r-0 sm:border-outline-variant/40"
+          className="text-center border-r last:border-r-0 border-outline-variant/40"
         >
-          <p className="font-display font-bold text-3xl md:text-4xl lg:text-5xl text-primary">
+          <p className="font-display font-bold text-xl sm:text-3xl md:text-4xl lg:text-5xl text-primary">
             <CountUp to={item.value} />
             {item.suffix && (
               <span className="text-secondary">{item.suffix}</span>
             )}
           </p>
-          <p className="mt-1 text-on-surface-variant text-xs md:text-sm font-medium tracking-wider uppercase">
+          <p className="mt-1 text-on-surface-variant text-[0.62rem] sm:text-xs md:text-sm font-medium tracking-wide sm:tracking-wider uppercase">
             {item.label}
           </p>
         </motion.div>

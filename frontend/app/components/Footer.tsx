@@ -18,8 +18,8 @@ const PLAN = [
 
 export function Footer() {
   return (
-    <footer className="bg-primary text-white pt-20 pb-10">
-      <div className="mx-auto max-w-7xl px-6 lg:px-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+    <footer className="bg-primary text-white pt-16 sm:pt-20 pb-10">
+      <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">
         <div>
           <Link
             href="/"
@@ -113,7 +113,7 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="mx-auto max-w-7xl px-6 lg:px-10 mt-16 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-white/60">
+      <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10 mt-12 sm:mt-16 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-white/60 text-center md:text-left">
         <p>© {new Date().getFullYear()} Qo'qon Shahar Hokimligi. Barcha huquqlar himoyalangan.</p>
         <div className="flex items-center gap-6">
           <Link href="/contact" className="hover:text-white">

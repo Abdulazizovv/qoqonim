@@ -111,8 +111,8 @@ function ReviewInitials({ name }: { name: string }) {
 function LoadingSkeleton() {
   return (
     <div className="pb-32 animate-pulse">
-      <div className="w-full h-[618px] bg-surface-container" />
-      <div className="mx-auto max-w-7xl px-6 lg:px-10 pt-16 space-y-6">
+      <div className="w-full h-[420px] sm:h-[520px] lg:h-[618px] bg-surface-container" />
+      <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10 pt-10 sm:pt-16 space-y-6">
         <div className="h-8 w-1/3 bg-surface-container rounded-xl" />
         <div className="h-4 w-full bg-surface-container rounded-xl" />
         <div className="h-4 w-5/6 bg-surface-container rounded-xl" />
@@ -157,7 +157,7 @@ function DescriptionGallery({
           )}
           {images[i] && (
             <figure className="overflow-hidden rounded-3xl bg-surface-container">
-              <div className="relative aspect-[16/10]">
+              <div className="relative aspect-[4/3] sm:aspect-[16/10]">
                 <Image
                   src={images[i].image}
                   alt={images[i].caption || `${name} rasmi ${i + 1}`}
@@ -249,13 +249,13 @@ export function AttractionDetailView({ slug }: Props) {
   return (
     <article className="pb-32">
       {/* ── Hero ── */}
-      <section className="relative w-full h-[618px] overflow-hidden bg-primary">
+      <section className="relative w-full h-[420px] sm:h-[520px] lg:h-[618px] overflow-hidden bg-primary">
         {data.image && (
           <Image src={data.image} alt={data.name} fill priority sizes="100vw" className="object-cover" />
         )}
         <div className="absolute inset-0 bg-gradient-to-b from-primary/30 via-transparent to-surface" />
 
-        <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10 h-full flex flex-col justify-end pb-16">
+        <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-6 lg:px-10 h-full flex flex-col justify-end pb-10 sm:pb-16">
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
             <div>
               <motion.span
@@ -269,11 +269,11 @@ export function AttractionDetailView({ slug }: Props) {
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.1 }}
-                className="font-display font-bold text-white text-4xl md:text-6xl lg:text-7xl max-w-3xl"
+                className="font-display font-bold text-white text-3xl sm:text-5xl md:text-6xl lg:text-7xl max-w-3xl leading-tight"
               >
                 {data.name}
               </motion.h1>
-              <div className="mt-5 flex items-center gap-3 text-white/85">
+              <div className="mt-4 sm:mt-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-white/85 text-sm sm:text-base">
                 <Star size={16} className="text-secondary-container fill-current" />
                 <span className="font-semibold">{Number(data.rating).toFixed(1)}</span>
                 <span className="text-white/50">·</span>
@@ -294,10 +294,10 @@ export function AttractionDetailView({ slug }: Props) {
       </section>
 
       {/* ── Body ── */}
-      <section className="mx-auto max-w-7xl px-6 lg:px-10 pt-16 grid grid-cols-1 lg:grid-cols-12 gap-10">
+      <section className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10 pt-10 sm:pt-16 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
         <div className="lg:col-span-8 space-y-12">
           {/* Audio guide */}
-          <div className="glass-card p-5 lg:p-6 flex items-center gap-5">
+          <div className="glass-card p-5 lg:p-6 flex flex-col sm:flex-row sm:items-center gap-5">
             <div className="shrink-0 w-16 h-16 lg:w-20 lg:h-20 rounded-full bg-gold-gradient grid place-items-center text-primary">
               <span className="material-symbols-outlined" style={{ fontSize: 32 }}>headphones</span>
             </div>
@@ -310,7 +310,7 @@ export function AttractionDetailView({ slug }: Props) {
                 <div className="h-full w-1/3 bg-primary rounded-full" />
               </div>
             </div>
-            <div className="flex items-center gap-2 shrink-0">
+            <div className="flex items-center justify-center gap-2 shrink-0 w-full sm:w-auto">
               <button type="button" aria-label="Oldingi" className="w-10 h-10 grid place-items-center rounded-full hover:bg-surface-container text-primary">
                 <SkipBack size={18} />
               </button>
@@ -361,7 +361,7 @@ export function AttractionDetailView({ slug }: Props) {
       {/* ── Nearby ── */}
       {nearby.length > 0 && (
         <section className="mt-24 bg-surface-container-low py-20">
-          <div className="mx-auto max-w-7xl px-6 lg:px-10">
+          <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10">
             <div className="flex items-end justify-between mb-10">
               <div>
                 <span className="label-eyebrow">Yaqin atrofda</span>
@@ -371,7 +371,7 @@ export function AttractionDetailView({ slug }: Props) {
             </div>
             <div className="flex gap-6 overflow-x-auto snap-x scrollbar-hide pb-2">
               {nearby.map((n) => (
-                <Link key={n.slug} href={`/attractions/${n.slug}`} className="min-w-[320px] snap-start group glass-card overflow-hidden p-4">
+                <Link key={n.slug} href={`/attractions/${n.slug}`} className="min-w-[260px] sm:min-w-[320px] snap-start group glass-card overflow-hidden p-4">
                   <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-surface-container">
                     {n.image && (
                       <Image src={n.image} alt={n.name} fill sizes="320px" className="object-cover transition-transform duration-500 group-hover:scale-105" />
@@ -394,7 +394,7 @@ export function AttractionDetailView({ slug }: Props) {
 
       {/* ── Reviews ── */}
       {data.reviews.length > 0 && (
-        <section className="mx-auto max-w-7xl px-6 lg:px-10 py-20">
+        <section className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10 py-16 sm:py-20">
           <div className="flex items-end justify-between mb-10">
             <div>
               <span className="label-eyebrow">Izohlar</span>
@@ -426,11 +426,11 @@ export function AttractionDetailView({ slug }: Props) {
       )}
 
       {/* ── Floating CTA ── */}
-      <div className="fixed bottom-8 left-1/2 -translate-x-1/2 z-40">
+      <div className="fixed bottom-5 sm:bottom-8 left-1/2 -translate-x-1/2 z-40 w-[calc(100%-2rem)] sm:w-auto">
         <button
           type="button"
           onClick={() => openBooking({ type: 'excursion', itemName: data.name })}
-          className="btn-primary !py-4 !px-8 shadow-2xl shadow-primary/30 flex items-center gap-3"
+          className="btn-primary !py-3.5 sm:!py-4 !px-5 sm:!px-8 shadow-2xl shadow-primary/30 flex items-center gap-3 w-full sm:w-auto text-sm sm:text-base"
         >
           <CalendarDays size={18} />
           EKSKURSIYA BRON QILISH

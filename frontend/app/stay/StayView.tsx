@@ -170,7 +170,7 @@ function RestaurantBooking() {
 
   return (
     <div className="grid grid-cols-1 lg:grid-cols-2 rounded-3xl overflow-hidden border border-outline-variant/40">
-      <div className="bg-primary text-white p-10 lg:p-14">
+      <div className="bg-primary text-white p-6 sm:p-10 lg:p-14">
         <span className="label-eyebrow !text-secondary-container">Restoran</span>
         <h3 className="heading-display !text-white text-3xl lg:text-4xl font-bold mt-2">
           Stol bron qilish
@@ -181,7 +181,7 @@ function RestaurantBooking() {
         </p>
       </div>
 
-      <form onSubmit={handleSubmit} className="bg-white p-10 lg:p-14 space-y-5">
+      <form onSubmit={handleSubmit} className="bg-white p-6 sm:p-10 lg:p-14 space-y-5">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <label className="block">
             <span className="text-xs uppercase tracking-widest text-on-surface-variant font-semibold">Ism</span>
@@ -336,28 +336,28 @@ export function StayView() {
   const [tab, setTab] = useState<Tab>('hotels');
 
   return (
-    <div className="pt-32 pb-24">
-      <div className="mx-auto max-w-7xl px-6 lg:px-10">
+    <div className="pt-28 sm:pt-32 pb-20 sm:pb-24">
+      <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10">
         <div className="text-center max-w-3xl mx-auto mb-12">
           <span className="label-eyebrow">Sayohat rejasi</span>
           <h1 className="heading-display text-4xl md:text-5xl lg:text-6xl font-bold">
             Bron va marshrutlar
           </h1>
-          <p className="mt-5 text-on-surface-variant text-lg">
+          <p className="mt-5 text-on-surface-variant text-base sm:text-lg">
             Mehmonxona va tur ro'yxatlari backend API'dan olinadi. Restoran
             bo'limi bron yuborish uchun ishlaydi.
           </p>
         </div>
 
         <div className="flex justify-center mb-12">
-          <div className="inline-flex p-1.5 rounded-full bg-surface-container">
+          <div className="inline-flex flex-wrap justify-center gap-1.5 p-1.5 rounded-3xl sm:rounded-full bg-surface-container">
             {TABS.map((t) => (
               <button
                 key={t.key}
                 type="button"
                 onClick={() => setTab(t.key)}
                 className={cn(
-                  'px-6 py-2.5 rounded-full text-sm font-semibold uppercase tracking-wider transition-all',
+                  'px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold uppercase tracking-wider transition-all',
                   tab === t.key
                     ? 'bg-primary text-white shadow'
                     : 'text-on-surface-variant hover:text-primary',

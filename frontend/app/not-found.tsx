@@ -4,8 +4,8 @@ import { AppShell } from './components/AppShell';
 export default function NotFound() {
   return (
     <AppShell>
-      <section className="min-h-[80vh] flex flex-col items-center justify-center text-center px-6 py-32">
-        <p className="font-display text-[9rem] md:text-[12rem] font-black leading-none text-primary/15 select-none">
+      <section className="min-h-[80vh] flex flex-col items-center justify-center text-center px-5 sm:px-6 py-28 sm:py-32">
+        <p className="font-display text-8xl sm:text-[9rem] md:text-[12rem] font-black leading-none text-primary/15 select-none">
           404
         </p>
         <span className="label-eyebrow -mt-10">Yo'lda adashdik</span>

@@ -135,10 +135,10 @@ export function BookingDialog({ args, onClose }: Props) {
             animate={{ y: 0, opacity: 1, scale: 1 }}
             exit={{ y: 20, opacity: 0, scale: 0.97 }}
             transition={{ type: 'spring', stiffness: 280, damping: 28 }}
-            className="relative w-full max-w-2xl bg-surface rounded-3xl overflow-hidden shadow-2xl"
+            className="relative w-full max-w-2xl max-h-[calc(100vh-2rem)] bg-surface rounded-3xl overflow-hidden shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="relative p-7 pr-14 bg-primary text-white">
+            <div className="relative p-5 sm:p-7 pr-14 bg-primary text-white">
               <button
                 type="button"
                 aria-label="Yopish"
@@ -188,7 +188,7 @@ export function BookingDialog({ args, onClose }: Props) {
                 </button>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="p-7 space-y-4 max-h-[70vh] overflow-y-auto">
+              <form onSubmit={handleSubmit} className="p-5 sm:p-7 space-y-4 max-h-[70vh] overflow-y-auto">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <IconField
                     Icon={User}

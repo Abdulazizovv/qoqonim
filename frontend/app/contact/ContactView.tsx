@@ -32,14 +32,14 @@ export function ContactView() {
   }
 
   return (
-    <section className="pt-32 pb-24">
-      <div className="mx-auto max-w-7xl px-6 lg:px-10">
+    <section className="pt-28 sm:pt-32 pb-20 sm:pb-24">
+      <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10">
         <div className="text-center max-w-2xl mx-auto mb-14">
           <span className="label-eyebrow">Aloqa</span>
           <h1 className="heading-display text-4xl md:text-5xl lg:text-6xl font-bold">
             Biz bilan bog'laning
           </h1>
-          <p className="mt-5 text-on-surface-variant text-lg">
+          <p className="mt-5 text-on-surface-variant text-base sm:text-lg">
             Sayohatingiz haqida savol bormi? Yozing — 24 soat ichida javob beramiz.
           </p>
         </div>
@@ -98,7 +98,7 @@ export function ContactView() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
             onSubmit={handleSubmit}
-            className="lg:col-span-3 glass-card p-8 lg:p-10 space-y-5"
+            className="lg:col-span-3 glass-card p-5 sm:p-8 lg:p-10 space-y-5"
           >
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <Field name="name" label="Ismingiz" required />

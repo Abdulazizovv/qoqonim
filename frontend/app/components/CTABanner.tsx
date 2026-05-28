@@ -32,7 +32,7 @@ export function CTABanner() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
-        className="relative mx-auto max-w-4xl px-6 lg:px-10 text-center"
+        className="relative mx-auto max-w-4xl px-5 sm:px-6 lg:px-10 text-center"
       >
         <Sparkles className="mx-auto mb-6 text-secondary-container" size={36} />
         <h2 className="heading-display !text-white text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-balance">
@@ -47,11 +47,11 @@ export function CTABanner() {
           <button
             type="button"
             onClick={() => open({ type: 'excursion' })}
-            className="btn-primary"
+          className="btn-primary w-full sm:w-auto"
           >
             Hozir bron qilish
           </button>
-          <Link href="/contact" className="btn-ghost-light">
+          <Link href="/contact" className="btn-ghost-light w-full sm:w-auto">
             Biz bilan bog'lanish
           </Link>
         </div>

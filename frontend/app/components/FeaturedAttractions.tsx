@@ -47,7 +47,7 @@ export function FeaturedAttractions() {
 
   return (
     <section className="relative py-24 lg:py-32">
-      <div className="mx-auto max-w-7xl px-6 lg:px-10">
+      <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10">
         <div className="max-w-2xl mb-16">
           <span className="label-eyebrow">Tavsiya etilgan joylar</span>
           <h2 className="heading-display text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
@@ -63,7 +63,7 @@ export function FeaturedAttractions() {
             {Array.from({ length: 3 }).map((_, i) => (
               <div
                 key={i}
-                className="h-[30rem] rounded-3xl bg-surface-container animate-pulse"
+                className="h-[24rem] sm:h-[30rem] rounded-3xl bg-surface-container animate-pulse"
               />
             ))}
           </div>

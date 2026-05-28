@@ -31,7 +31,7 @@ export function HeroSection() {
   }, []);
 
   return (
-    <section className="relative w-full min-h-screen overflow-hidden bg-primary">
+    <section className="relative w-full min-h-[760px] md:min-h-screen overflow-hidden bg-primary">
       <div
         aria-hidden
         className="absolute inset-0 bg-cover bg-center scale-105 will-change-transform"
@@ -47,12 +47,12 @@ export function HeroSection() {
         className="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"
       />
 
-      <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10 pt-40 pb-32 lg:pt-48 lg:pb-40 flex flex-col items-center text-center min-h-screen justify-center">
+      <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-6 lg:px-10 pt-32 pb-12 md:pt-44 md:pb-40 flex flex-col items-center text-center min-h-[760px] md:min-h-screen justify-center">
         <motion.span
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="inline-block px-5 py-2 mb-8 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white/90 text-xs font-semibold tracking-[0.3em] uppercase"
+          className="inline-block px-4 sm:px-5 py-2 mb-6 sm:mb-8 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white/90 text-[0.68rem] sm:text-xs font-semibold tracking-[0.22em] sm:tracking-[0.3em] uppercase"
         >
           O'zbekiston · Farg'ona vodiysi
         </motion.span>
@@ -71,7 +71,7 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.25 }}
-          className="mt-6 max-w-2xl text-white/85 text-base md:text-lg leading-relaxed"
+          className="mt-5 sm:mt-6 max-w-2xl text-white/85 text-sm sm:text-base md:text-lg leading-relaxed"
         >
           Saroylar, masjidlar, madrasalar va Ipak yo'li merosi bilan tanishing.
           Qo'qonning diqqatga sazovor joylari, xaritasi va sayohat xizmatlari
@@ -82,7 +82,7 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.4 }}
-          className="mt-10 flex flex-col sm:flex-row items-center gap-4"
+          className="mt-8 sm:mt-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 w-full sm:w-auto"
         >
           <Link href="/attractions" className="btn-primary group">
             Joylarni ko'rish
@@ -101,7 +101,7 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
-          className="absolute left-1/2 -translate-x-1/2 bottom-0 translate-y-1/2 w-[min(100%-3rem,64rem)]"
+          className="mt-10 w-full max-w-5xl md:absolute md:left-1/2 md:-translate-x-1/2 md:bottom-0 md:translate-y-1/2 md:w-[min(100%-3rem,64rem)]"
         >
           <StatsBanner />
         </motion.div>
