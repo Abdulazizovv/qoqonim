@@ -9,7 +9,7 @@ export default function HomePage() {
   return (
     <AppShell bare>
       <HeroSection />
-      <div className="pt-24" />
+      <div className="pt-28 sm:pt-36" />
       <FeaturedAttractions />
       <MapPreview />
       <Testimonials />
